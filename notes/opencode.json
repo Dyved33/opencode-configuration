@@ -49,20 +49,20 @@
   "skills": [".opencode/skills"],
   "mcp": {
     "servers": {
-      "obsidian-search": { "type": "remote", "url": "http://127.0.0.1:8848/mcp", "protocol": "auto", "disabled": false, "pool": true },
+      "filesystem": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-filesystem", "."], "disabled": false },
       "fetch": { "type": "local", "command": ["mcp-server-fetch"], "disabled": false }
     }
   },
   "tools": {
-    "obsidian-search*": "deny",
+    "filesystem*": "deny",
     "fetch*": "deny"
   },
   "agent": {
     "appunti": {
-      "tools": { "obsidian-search*": "allow", "fetch*": "allow" }
+      "tools": { "filesystem*": "allow", "fetch*": "allow" }
     },
     "revisore": {
-      "tools": { "obsidian-search*": "allow", "fetch*": "allow" }
+      "tools": { "filesystem*": "allow", "fetch*": "allow" }
     }
   },
   "compaction": {
@@ -144,7 +144,7 @@
     { "action": "shell", "resource": "git show*", "effect": "allow" },
     { "action": "shell", "resource": "obsidian-mcp-search status*", "effect": "allow" },
     { "action": "shell", "resource": "*env*", "effect": "deny" },
-    { "action": "mcp.use", "resource": "obsidian-search*", "effect": "allow" },
+    { "action": "mcp.use", "resource": "filesystem*", "effect": "allow" },
     { "action": "mcp.use", "resource": "fetch*", "effect": "allow" },
     { "action": "webfetch", "resource": "*", "effect": "allow" },
     { "action": "websearch", "resource": "*", "effect": "allow" },
