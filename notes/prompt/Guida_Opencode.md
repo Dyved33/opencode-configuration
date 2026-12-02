@@ -73,7 +73,7 @@ Le due skill già presenti in `~/.agents/skills/` e `~/.config/opencode/vendor/`
 I server MCP non sono globali per tutti i turni: il loro schema tool viene inviato solo agli agenti autorizzati (`appunti` e `revisore`). Negli altri turni il contesto statico rimane leggero:
 
 - **`obsidian-search`**: ricerca semantica locale nel vault su porta 8848 (protocollo sicuro `https://`).
-- **`fetch`**: server MCP locale (`mcp-server-fetch`) per estrarre documentazioni ufficiali online, RFC e pagine web convertite direttamente in Markdown compatto, senza residui HTML.
+- **`fetch`**: server MCP locale avviato con `npx -y mcp-server-fetch-typescript`, per estrarre documentazione online e pagine web in Markdown compatto. Non richiede installazione globale.
 
 ## Nuovi plugin
 

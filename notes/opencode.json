@@ -39,7 +39,7 @@
   "plugins": [
     "opencode-parser",
     {
-      "package": "@plannotator/opencode@0.28.61",
+      "package": "@plannotator/opencode@latest",
       "options": { "workflow": "plan-agent", "planningAgents": ["plan"] }
     },
     "@azumag/opencode-rate-limit-fallback@2.1.0",
